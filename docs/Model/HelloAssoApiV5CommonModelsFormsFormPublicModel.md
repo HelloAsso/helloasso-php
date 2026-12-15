@@ -7,6 +7,8 @@ Name | Type | Description | Notes
 **organization_logo** | **string** | Organization Logo | [optional]
 **organization_name** | **string** | Organization Name | [optional]
 **tiers** | [**\OpenAPI\Client\Model\HelloAssoApiV5CommonModelsFormsTierPublicModel[]**](HelloAssoApiV5CommonModelsFormsTierPublicModel.md) | Tiers | [optional]
+**activities** | [**\OpenAPI\Client\Model\HelloAssoApiV5CommonModelsFormsActivitiesActivityPublicModel[]**](HelloAssoApiV5CommonModelsFormsActivitiesActivityPublicModel.md) | Activities of the form with their attached tiers  Null when the form has no activity | [optional]
+**activity_categories** | [**\OpenAPI\Client\Model\HelloAssoApiV5CommonModelsFormsActivityCategoriesActivityCategoryPublicModel[]**](HelloAssoApiV5CommonModelsFormsActivityCategoriesActivityCategoryPublicModel.md) | Activity categories of the form that contain at least one listed activity  Null when the form has no activity or no category to expose | [optional]
 **activity_type** | **string** | Activity type of the event eg. \&quot;Atelier(s) / Stage(s)\&quot; matching one of the provided type values &lt;a href&#x3D;\&quot;index#!/Values/Values_Get\&quot;&gt; provided here&lt;/a&gt; or a custom value is allowed. | [optional]
 **activity_type_id** | **int** | Activity type identifier | [optional]
 **place** | [**\OpenAPI\Client\Model\HelloAssoApiV5CommonModelsCommonPlaceModel**](HelloAssoApiV5CommonModelsCommonPlaceModel.md) |  | [optional]

@@ -5,8 +5,9 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **id** | **int** | The refund operation identifier. | [optional]
-**amount** | **int** | The amount for this refund. | [optional]
+**amount** | **int** | The amount for this refund, excluding tip and insurance. | [optional]
 **amount_tip** | **int** | The amount tip for this refund. | [optional]
+**amount_insurance** | **int** | Cancellation insurance amount refunded in cents (0 if none). | [optional]
 **status** | [**\OpenAPI\Client\Model\HelloAssoApiV5CommonModelsEnumsOperationState**](HelloAssoApiV5CommonModelsEnumsOperationState.md) |  | [optional]
 **meta** | [**\OpenAPI\Client\Model\HelloAssoApiV5CommonModelsCommonMetaModel**](HelloAssoApiV5CommonModelsCommonMetaModel.md) |  | [optional]
 

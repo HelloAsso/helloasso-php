@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**total** | **int** | Total amount in cents | [optional]
+**total** | **int** | Total amount in cents. When tip or insurance are returned, Total includes them. | [optional]
 **vat** | **int** | Vat amount in cents | [optional]
 **discount** | **int** | Discount amount in cents | [optional]
 

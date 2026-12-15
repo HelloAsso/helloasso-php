@@ -14,5 +14,9 @@ Name | Type | Description | Notes
 **price_category** | [**\OpenAPI\Client\Model\HelloAssoApiV5CommonModelsEnumsPriceCategory**](HelloAssoApiV5CommonModelsEnumsPriceCategory.md) |  | [optional]
 **tier_type** | [**\OpenAPI\Client\Model\HelloAssoApiV5CommonModelsEnumsTierType**](HelloAssoApiV5CommonModelsEnumsTierType.md) |  | [optional]
 **is_enabled** | **bool** | is true if tier state is ENABLED  is false if tier state is DISABLED | [optional]
+**activity_id** | **int** | Id of the activity this tier is attached to, null for standalone/legacy tiers | [optional]
+**activity_label** | **string** | Label of the activity this tier is attached to, null for standalone/legacy tiers | [optional]
+**category_id** | **int** | Id of the category of the activity this tier is attached to, null when the tier has no activity or the activity has no category | [optional]
+**category_label** | **string** | Label of the category of the activity this tier is attached to, null when the tier has no activity or the activity has no category | [optional]
 
 [[Back to Model list]](../../README.md#models) [[Back to API list]](../../README.md#endpoints) [[Back to README]](../../README.md)
